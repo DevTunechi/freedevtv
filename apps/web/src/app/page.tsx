@@ -47,17 +47,18 @@ export default function Page() {
         </p>
       </div>
 
-      {/* Main Download Button */}
+     {/* Main Download Button */}
 <div className="w-full flex flex-col items-center gap-2 mb-12">
   <a 
-    href="/downloads/free-dev-tv-v1.apk" 
-    download="FreeDevTV_v1.0.apk"
-    className="w-full bg-neon-green text-black font-black py-5 rounded-full flex items-center justify-center gap-3 text-lg shadow-[0_0_25px_rgba(57,255,20,0.6)] hover:scale-[1.02] transition-transform"
+    href="https://drive.google.com/file/d/19HoJRjc0WlqO3KJl714Ov0UAbIyoNL06/view?usp=drive_link" 
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-full bg-neon-green text-black font-black py-5 rounded-full flex items-center justify-center gap-3 text-lg shadow-[0_0_25px_rgba(57,255,20,0.6)] hover:scale-[1.02] transition-transform text-center"
   >
     <Download size={24} strokeWidth={3} />
     DOWNLOAD APK V1.0 (ANDROID)
   </a>
-  <p className="text-[10px] text-gray-500 font-mono">Size: ~180.12MB | Optimized for Android 9+</p>
+  <p className="text-[10px] text-gray-500 font-mono">Size: ~172MB | Optimized for Android 9+</p>
 </div>
 
       {/* Support Section */}

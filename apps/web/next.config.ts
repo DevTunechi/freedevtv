@@ -4,9 +4,6 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: ['172.23.68.192'],
 
   experimental: {
-    turbopack: {
-      root: '../../',
-    },
   },
 };
 
