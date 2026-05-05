@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-green: #39FF14;
+  --color-onyx: #0a0a0a;
+}
+
+:root {
+  --neon-glow: 0 0 15px rgba(57, 255, 20, 0.4);
+  --neon-glow-strong: 0 0 30px rgba(57, 255, 20, 0.6);
+}
+
+body {
+  background: radial-gradient(circle at center, #121212 0%, #0a0a0a 100%);
+  color: white;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+@utility neon-border {
+  border: 1px solid rgba(57, 255, 20, 0.3);
+  box-shadow: var(--neon-glow);
+}
+
+@utility glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
