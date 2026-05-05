@@ -20,7 +20,7 @@ export default function Page() {
           for GitHub&apos;s 12,303+ Channels
         </h2>
         <p className="text-neon-green text-[10px] lg:text-xs font-mono uppercase tracking-[0.3em] font-bold">
-          This is a Free Development Project. We built the player, you bring the list.
+          This is a Free Development Project. We built the player, you watch for free.
         </p>
       </div>
 
@@ -50,15 +50,17 @@ export default function Page() {
      {/* Main Download Button */}
 <div className="w-full flex flex-col items-center gap-2 mb-12">
   <a 
-    href="https://drive.google.com/file/d/19HoJRjc0WlqO3KJl714Ov0UAbIyoNL06/view?usp=drive_link" 
-    target="_blank"
-    rel="noopener noreferrer"
-    className="w-full bg-neon-green text-black font-black py-5 rounded-full flex items-center justify-center gap-3 text-lg shadow-[0_0_25px_rgba(57,255,20,0.6)] hover:scale-[1.02] transition-transform text-center"
+    href="https://drive.google.com/uc?export=download&id=19HoJRjc0WlqO3KJl714Ov0UAbIyoNL06" 
+    download="FreeDevTV_v1.apk"
+    target="_self" 
+    className="w-full bg-neon-green text-black font-black py-5 rounded-full flex items-center justify-center gap-3 text-lg shadow-[0_0_25px_rgba(57,255,20,0.6)] hover:scale-[1.02] transition-transform text-center cursor-pointer"
   >
     <Download size={24} strokeWidth={3} />
     DOWNLOAD APK V1.0 (ANDROID)
   </a>
-  <p className="text-[10px] text-gray-500 font-mono">Size: ~172MB | Optimized for Android 9+</p>
+  <p className="text-[10px] text-gray-500 font-mono">
+    Size: ~172MB | <span className="text-neon-green">Direct Download</span>
+  </p>
 </div>
 
       {/* Support Section */}
