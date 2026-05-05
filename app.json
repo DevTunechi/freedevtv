@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "97554a20-7b24-40b9-aa26-44f1a4d91a81"
+      }
+    },
+    "android": {
+      "package": "com.devtunechi.freedevtv"
+    }
+  }
+}
